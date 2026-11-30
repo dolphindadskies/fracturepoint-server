@@ -37,7 +37,7 @@ creator videos, original schematics and important differences in our setup:
 
 ## Launch duping
 
-The launch item-duping event runs through **November 29, 2026 at 10:01 PM Pacific**.
+The launch item-duping event runs through **December 31, 2026**, ending **January 1, 2027 at 12:00 AM Pacific**.
 Use `/guide` and `/duping` in game for the current instructions and event status.
 Rare future official dupe events will celebrate community growth. Discovered
 item dupes are patched between official events. TNT duplication remains allowed
