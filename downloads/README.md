@@ -1,18 +1,26 @@
-# Join Fracturepoint — optional pack and proximity voice
+# Join Fracturepoint SMP
+
+## Join with vanilla Minecraft
+
+1. Launch **Minecraft Java Edition 26.2** with your Minecraft account.
+2. Select **Multiplayer → Add Server** and enter `fracturepoint.duckdns.org`.
+3. Select **Done**, then **Join Server**. No client mods or pack download required.
+
+You’re ready to play. The rest of this page is for optional proximity voice.
+
+## Add proximity voice
+
+If voice already works, keep your current profile.
 
 **[Download the ready-to-play Fracturepoint pack](https://github.com/dolphindadskies/fracturepoint-server/raw/refs/heads/main/downloads/Fracturepoint-full-fallback-26.2-1.0.1.mrpack)**
 
-**You can join with normal Minecraft Java 26.2. The pack is optional.** This ready-to-play download includes voice and performance mods, so you do not have to find individual mod files. A plain vanilla client cannot download executable mods just by joining.
-
 1. Open the `.mrpack` in **[Prism Launcher](https://prismlauncher.org/download/)** or the **[Modrinth App](https://modrinth.com/app)**. Sign in with your own Minecraft account and launch the new **Fracturepoint** profile.
-2. Choose **Multiplayer → Fracturepoint SMP → Join**. Accept a managed-pack download if prompted; close and relaunch this profile if it asks you to restart.
+2. Choose **Multiplayer → Fracturepoint SMP → Join**. Accept a managed-pack download if prompted. Close and relaunch this profile if it asks you to restart.
 3. **First visit only: press V.** Follow the voice setup to select your microphone and headphones/speakers. Choose **Push to talk** and assign a key, or choose **Voice activation** and adjust its threshold. Use the microphone test to check your input, then finish the setup.
 
-**Next time: launch the same Fracturepoint profile and join.** Your audio choices are saved and voice reconnects automatically. AutoModpack checks for pack updates on launch; an update may require a restart. You do not need to reinstall or repeat setup each visit.
+**Next time: launch the same Fracturepoint profile and join.** Your audio choices are saved and voice reconnects automatically. AutoModpack checks for pack updates on launch. An update may require a restart. You do not need to reinstall or repeat setup each visit.
 
-**Server address:** `fracturepoint.duckdns.org`  
-**Minecraft:** Java Edition 26.2 / Fabric 0.19.5  
-**Community and help:** https://discord.gg/Wy9r5aJ4EH
+[Discord help](https://discord.gg/Wy9r5aJ4EH)
 
 ## Know when voice is ready
 
@@ -32,11 +40,9 @@
 
 Each player chooses their own microphone and talk mode once. The pack does not turn on an always-open microphone or bypass operating-system permissions. See [Simple Voice Chat's setup guide](https://dev.modrepo.de/minecraft/voicechat/wiki/client_setup) and [troubleshooting guide](https://dev.modrepo.de/minecraft/voicechat/wiki/troubleshooting).
 
-## Already installed? Keep your working profile
+## Alternative download
 
-If your existing Fracturepoint profile already has AutoModpack and the managed pack, keep using it. If it does not, import the ready-to-play pack above into a new profile and complete the first join and any requested restart. Keep your existing profile and its personal settings.
-
-If you prefer the smaller initial download, the [lightweight starter pack](https://github.com/dolphindadskies/fracturepoint-server/raw/refs/heads/main/downloads/Fracturepoint-starter-26.2-1.0.1.mrpack) installs AutoModpack first. Join, accept **Download modpack**, close and relaunch when prompted, then join again and press **V** for your first voice setup. Import **one** pack into a new profile; do not combine both in the same instance.
+If you prefer the smaller initial download, the [lightweight starter pack](https://github.com/dolphindadskies/fracturepoint-server/raw/refs/heads/main/downloads/Fracturepoint-starter-26.2-1.0.1.mrpack) installs AutoModpack first. Join, accept **Download modpack**, close and relaunch when prompted, then join again and press **V** for your first voice setup. Import only one pack per profile.
 
 ## Your saved server entry
 
