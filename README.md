@@ -51,15 +51,21 @@ The launch barrel event runs through **December 31, 2026**, ending at **12:00 AM
 
 **Join on Java 26.2** · `fracturepoint.duckdns.org` · [Optional starter pack and voice setup](downloads/README.md)
 
+![Fracturepoint SMP promotional artwork with a campfire and the Far Lands](https://static.planetminecraft.com/files/image/minecraft/server/2026/915/20411521-fracturepoint-foreground-v_xl.webp)
+
+| The Far Lands cliffs | Inside a snow-covered passage |
+| --- | --- |
+| ![Water spilling from the overhanging cliffs of the Far Lands](https://static.planetminecraft.com/files/image/minecraft/server/2026/915/20411522-farlands-gameplay_xl.webp) | ![Snow on a ledge between the walls of the Far Lands](https://static.planetminecraft.com/files/image/minecraft/server/2026/915/20411549-far-lands-snow_xl.webp) |
+
 The castle courtyard and Central Station are player builds away from spawn. The giant creeper marks the fireworks line, and the glow squid marks the ink line. These photos are from the server.
 
 [![Cherry trees and reflecting pools at the Fracturepoint castle](branding/world-tour/castle-court.webp)](https://fracturepoint.duckdns.org/#gallery)
 
+![Gold trim and glass arches inside the Fracturepoint castle](branding/world-tour/gallery.webp)
+
 | Central Station at sunrise | The railway at night |
 | --- | --- |
 | ![The creeper above Central Station at sunrise](branding/world-tour/rail-sunrise.webp) | ![The totem, giant slime and glow squid over the station at night](branding/world-tour/rail-yard.webp) |
-
-![Gold trim and glass arches inside the Fracturepoint castle](branding/world-tour/gallery.webp)
 
 ## Find Fracturepoint on Minecraft server lists
 
