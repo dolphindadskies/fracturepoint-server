@@ -49,6 +49,8 @@ The launch barrel event runs through **December 31, 2026**, ending at **12:00 AM
 
 ## Inside Fracturepoint
 
+**Join on Java 26.2** · `fracturepoint.duckdns.org` · [Optional starter pack and voice setup](downloads/README.md)
+
 The castle courtyard and Central Station are player builds away from spawn. The giant creeper marks the fireworks line, and the glow squid marks the ink line. These photos are from the server.
 
 [![Cherry trees and reflecting pools at the Fracturepoint castle](branding/world-tour/castle-court.webp)](https://fracturepoint.duckdns.org/#gallery)
@@ -56,6 +58,8 @@ The castle courtyard and Central Station are player builds away from spawn. The 
 | Central Station at sunrise | The railway at night |
 | --- | --- |
 | ![The creeper above Central Station at sunrise](branding/world-tour/rail-sunrise.webp) | ![The totem, giant slime and glow squid over the station at night](branding/world-tour/rail-yard.webp) |
+
+![Gold trim and glass arches inside the Fracturepoint castle](branding/world-tour/gallery.webp)
 
 ## Find Fracturepoint on Minecraft server lists
 
