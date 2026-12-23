@@ -45,7 +45,7 @@ The restored classic Far Lands begin around **12.55 million blocks** from the ce
 
 The launch barrel event runs through **December 31, 2026**, ending at **12:00 AM Pacific on January 1, 2027**. Check `/duping` before using the method. Other item duplication exploits are outside the event. TNT duplication for player-built mechanisms is allowed separately.
 
-[Join Discord](https://discord.gg/Wy9r5aJ4EH) for the event video and community guides.
+[See the barrel steps with pictures](#barrel-dupe-guide) or [join Discord](https://discord.gg/Wy9r5aJ4EH) for the event video and community guides.
 
 ## Inside Fracturepoint
 
@@ -66,6 +66,17 @@ The castle courtyard and Central Station are player builds away from spawn. The 
 | Central Station at sunrise | The railway at night |
 | --- | --- |
 | ![The creeper above Central Station at sunrise](branding/world-tour/rail-sunrise.webp) | ![The totem, giant slime and glow squid over the station at night](branding/world-tour/rail-yard.webp) |
+
+### Barrel dupe guide
+
+![A player puts a diamond in a barrel on a redstone block. The four steps are below.](branding/world-tour/barrel-guide.webp)
+
+In **Survival**, check `/duping` first. This launch event runs through **December 31, 2026 (Pacific)**.
+
+1. Place a **redstone block**. Put a **barrel** directly on top.
+2. Open the barrel. Put the item you want to copy in the **top-left slot**. Close the barrel.
+3. Select an **empty hotbar slot** so your main hand is empty.
+4. Hold **Shift** to crouch and **right-click the barrel**. The copy goes into your hand. The original stays in the barrel.
 
 ## Find Fracturepoint on Minecraft server lists
 
