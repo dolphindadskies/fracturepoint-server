@@ -1,54 +1,53 @@
-# Fracturepoint SMP — Farlands Anarchy
+# Fracturepoint SMP — Far Lands anarchy on Minecraft Java
 
-<img src="branding/fsmp-mossy-stone-icon.png" alt="Fracturepoint SMP mossy stone FSMP icon" width="128" height="128">
+<img src="branding/fsmp-mossy-stone-icon.png" alt="Fracturepoint SMP mossy stone FSMP icon" width="100" height="100">
 
-**Permanent Far Lands anarchy. PvP, raids and griefing are allowed.**
+**Server address** `fracturepoint.duckdns.org` · **Java Edition 26.2** · **Public** · **Hard survival**
+
+Build a route to the restored classic Far Lands, experiment with ender pearl launchers and orbital TNT cannons, or hide a base where nobody has thought to look. Fracturepoint is a permanent survival world where players can fight, raid and destroy builds.
+
+[Copy the server address and see the world](https://fracturepoint.duckdns.org/) · [Cannon designs](guides/CANNONS.md) · [Rules](SERVER-RULES.md) · [Discord](https://discord.gg/Wy9r5aJ4EH)
 
 ## Join with vanilla Minecraft
 
-1. Launch **Minecraft Java Edition 26.2** with your Minecraft account.
-2. Select **Multiplayer → Add Server** and enter `fracturepoint.duckdns.org`.
-3. Select **Done**, then **Join Server**. No client mods or pack download required.
+1. Launch **Minecraft Java Edition 26.2**. You can join without installing any mods.
+2. Open **Multiplayer → Add Server** and enter `fracturepoint.duckdns.org`.
+3. Choose **Done → Join Server**. Accept the server artwork when prompted.
+
+There’s no whitelist or application. You can join directly from Minecraft even if your browser can’t open the website. Bedrock Edition isn’t supported.
 
 ## What to expect
 
-Fracturepoint opened November 8, 2026. New players spawn at random within a
-2,000 × 2,000 area. The world has no scheduled wipes, land claims, homes,
-TPA, warps, Waystones or donor teleport shortcuts.
+New players start at random in a 2,000 × 2,000 area. If you land among ruins, head for the nearest tree line and gather food. Get off the main trail before you hide your first supplies. To meet a friend, agree on a landmark in a whisper with `/msg PlayerName hello`.
 
-Use `/guide` for server info, `/duping` for current event status and `/discord` for the community link.
+Fracturepoint opened November 8, 2026. There are no scheduled wipes, land claims, homes, TPA, warps, Waystones or donor teleport shortcuts. The online list includes automated helpers.
+
+Use `/guide` for help, `/duping` for current event status and `/discord` for the community. You can also open **Pause → Server Links**.
 
 ## Optional proximity voice
 
-[Voice setup and troubleshooting](downloads/README.md) are available if you want proximity chat. You can also open the guide in game with `/starter`.
+See [voice setup and troubleshooting](downloads/README.md) for the Windows installer and the Prism or Modrinth pack. Use `/starter` for setup help in game. Once you’ve launched the Fracturepoint profile, press **V** to choose your microphone and output device.
 
 ## Explore the Far Lands and build your history
 
-Restored Classic Far Lands begin
-around 12.55 million blocks from the center. Travel by normal portals and
-player-built transportation, build highways and bases, raid rivals and leave
-your mark in the permanent world.
+The restored classic Far Lands begin around **12.55 million blocks** from the center. Players build their own Nether routes, highways and launchers. A route that gets your crew home can also lead rivals straight to your base.
 
 ## Cannons and long-distance travel
 
-Learn about the shared Far Lands pearl launcher and orbital cannon, including
-creator videos, original schematics and important differences in our setup: 
-**[Cannon guide](guides/CANNONS.md)**.
+- **Pearl cannons** launch an ender pearl for long-distance travel. Range depends on the build and the launch.
+- **Orbital strike cannons** fire TNT at coordinates programmed in advance. A fishing rod can trigger release. Players can build their own machines. The shared orbital installation is closed to public operation.
+
+[Compare the two machines](https://fracturepoint.duckdns.org/cannons) or [open the original videos, schematics and launch notes](guides/CANNONS.md). Fracturepoint is independent of Unstable SMP and its creators.
 
 ## Launch duping
 
-The launch item-duping event runs through **December 31, 2026**, ending **January 1, 2027 at 12:00 AM Pacific**.
-Rare future official dupe events will celebrate community growth. Discovered
-item dupes are patched between official events. TNT duplication remains allowed
-for player-built mechanisms.
+The launch barrel event runs through **December 31, 2026**, ending at **12:00 AM Pacific on January 1, 2027**. Check `/duping` before using the method. Other item duplication exploits are outside the event. TNT duplication for player-built mechanisms is allowed separately.
 
-**[Join our Discord](https://discord.gg/Wy9r5aJ4EH)** for the dupe video, setup
-guides and community. The same links are available through `/discord` and
-**Pause → Server Links** in game.
+[Join Discord](https://discord.gg/Wy9r5aJ4EH) for the event video and community guides.
 
 ## Find Fracturepoint on Minecraft server lists
 
-Browse the screenshots, read the listing and use each site's free voting option if you want to help other players discover the server:
+You can see screenshots and help people find the server by voting on any of these listings.
 
 - [Planet Minecraft — Fracturepoint SMP](https://www.planetminecraft.com/server/fracturepoint-far-lands-anarchy/)
 - [Minecraft-MP — Fracturepoint SMP](https://minecraft-mp.com/server-s366614)
@@ -56,6 +55,4 @@ Browse the screenshots, read the listing and use each site's free voting option 
 
 Voting is optional. No purchase or vote is required to join or use the announced duplication event.
 
-Older expedition/Waystones releases in this repository describe an earlier
-project. Use the join steps above for the live server.
-
+Older expedition/Waystones releases in this repository describe an earlier project. Use the join steps above for the live server.
