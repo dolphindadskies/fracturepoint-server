@@ -51,11 +51,11 @@ The launch barrel event runs through **December 31, 2026**, ending at **12:00 AM
 
 **Join on Java 26.2** · `fracturepoint.duckdns.org` · [Optional starter pack and voice setup](downloads/README.md)
 
-![Fracturepoint SMP promotional artwork with a campfire and the Far Lands](https://static.planetminecraft.com/files/image/minecraft/server/2026/915/20411521-fracturepoint-foreground-v_xl.webp)
+![Fracturepoint SMP promotional artwork with a campfire and the Far Lands](branding/world-tour/fracturepoint.webp)
 
 | The Far Lands cliffs | Inside a snow-covered passage |
 | --- | --- |
-| ![Water spilling from the overhanging cliffs of the Far Lands](https://static.planetminecraft.com/files/image/minecraft/server/2026/915/20411522-farlands-gameplay_xl.webp) | ![Snow on a ledge between the walls of the Far Lands](https://static.planetminecraft.com/files/image/minecraft/server/2026/915/20411549-far-lands-snow_xl.webp) |
+| ![Water spilling from the overhanging cliffs of the Far Lands](branding/world-tour/far-lands.webp) | ![Snow on a ledge between the walls of the Far Lands](branding/world-tour/far-lands-snow.webp) |
 
 The castle courtyard and Central Station are player builds away from spawn. The giant creeper marks the fireworks line, and the glow squid marks the ink line. These photos are from the server.
 
