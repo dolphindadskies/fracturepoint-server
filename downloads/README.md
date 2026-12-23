@@ -1,58 +1,65 @@
 # Join Fracturepoint SMP
 
+**Minecraft Java Edition 26.2** · `fracturepoint.duckdns.org` · [World and first night](https://fracturepoint.duckdns.org/#first-night) · [Server rules](../SERVER-RULES.md)
+
 ## Join with vanilla Minecraft
 
-1. Launch **Minecraft Java Edition 26.2** with your Minecraft account.
-2. Select **Multiplayer → Add Server** and enter `fracturepoint.duckdns.org`.
-3. Select **Done**, then **Join Server**. No client mods or pack download required.
+1. Open **Java Edition 26.2 → Multiplayer → Add Server**.
+2. Enter `fracturepoint.duckdns.org`. Choose **Done → Join Server**.
+3. Accept the server artwork if prompted. Type `/guide` for help.
 
-You’re ready to play. The rest of this page is for optional proximity voice.
+You can play without installing any mods. If the website won’t open, join from Minecraft with the address above. The remaining steps are optional.
 
 ## Add proximity voice
 
-If voice already works, keep your current profile.
+Already hearing other players? Keep your current profile.
 
-**[Download the ready-to-play Fracturepoint pack](https://github.com/dolphindadskies/fracturepoint-server/raw/refs/heads/main/downloads/Fracturepoint-full-fallback-26.2-1.0.1.mrpack)**
+### Windows with the official Minecraft Launcher
 
-1. Open the `.mrpack` in **[Prism Launcher](https://prismlauncher.org/download/)** or the **[Modrinth App](https://modrinth.com/app)**. Sign in with your own Minecraft account and launch the new **Fracturepoint** profile.
-2. Choose **Multiplayer → Fracturepoint SMP → Join**. Accept a managed-pack download if prompted. Close and relaunch this profile if it asks you to restart.
-3. **First visit only: press V.** Follow the voice setup to select your microphone and headphones/speakers. Choose **Push to talk** and assign a key, or choose **Voice activation** and adjust its threshold. Use the microphone test to check your input, then finish the setup.
+1. Quit Minecraft and its launcher. Open the [Fracturepoint player pack page](https://fracturepoint.duckdns.org/join?manual=1) and choose **Download for Windows**.
+2. Open **Fracturepoint Setup**. It’s an unsigned community installer, so Windows may show a publisher warning. Only proceed if you trust the file. Setup needs no password. Use the official launcher for sign-in.
+3. Keep the launcher in front while setup tries to start the game. If Play stays on screen, choose **Java Edition → Installations → Fracturepoint SMP → Play**. Use the saved **Fracturepoint SMP** entry in Multiplayer if the game doesn’t join automatically.
+4. Press **V** in the game. Select your microphone and headphones. Choose a push-to-talk key or voice activation, then try the microphone test.
 
-**Next time: launch the same Fracturepoint profile and join.** Your audio choices are saved and voice reconnects automatically. AutoModpack checks for pack updates on launch. An update may require a restart. You do not need to reinstall or repeat setup each visit.
+### Prism Launcher or Modrinth on Windows, macOS or Linux
+
+1. [Download the Java 26.2 player pack](https://fracturepoint.duckdns.org/Fracturepoint-26.2-1.2.1.mrpack) and import it into [Prism Launcher](https://prismlauncher.org/download/) or the [Modrinth App](https://modrinth.com/app).
+2. Launch the imported profile and open **Multiplayer → Fracturepoint SMP → Join**. Allow the managed update if prompted. If Minecraft asks for a restart, close it and launch that same profile again.
+3. Press **V** to select your microphone, headphones and talk mode.
+
+**Next time**, start the same Fracturepoint profile. AutoModpack checks for updates. There’s no need to run setup again each session.
 
 [Discord help](https://discord.gg/Wy9r5aJ4EH)
 
 ## Know when voice is ready
 
-- **Press V** to open the voice menu; **Settings** contains the microphone test and audio-device choices. Custom clients may use a different key: check **Options → Controls → Key Binds → Voice Chat**.
-- **Push to talk:** hold the key you chose while speaking. It has no assigned key until you choose one. **Voice activation:** check the microphone is unmuted; **M** toggles microphone mute with the default key bindings.
+- **Press V** to open the voice menu. **Settings** contains the microphone test and audio-device choices. Custom clients may use a different key. Check **Options → Controls → Key Binds → Voice Chat**.
+- **Push to talk** — hold the key you chose while speaking. It has no assigned key until you choose one. **Voice activation** — check the microphone is unmuted. **M** toggles microphone mute with the default key bindings.
 - A talking icon indicates speech activity. **No icon while everyone is quiet does not, by itself, mean voice is disconnected.** A muted microphone, disabled speaker and disconnected plug are different states.
 - Voice icons are enabled by default. If you hid them, open **V** and check the eye/icon visibility control and the HUD icon settings.
-- Proximity voice reaches nearby players, up to approximately **48 blocks** on Fracturepoint. Two people thousands of blocks apart will not hear one another through proximity chat.
+- Normal proximity voice reaches **55 blocks horizontally** in the same dimension, even when one person is far above or below the other. Voice whispers use a shorter range. Private text chat is separate. Use `/msg PlayerName hello` to whisper in text.
 
 ## If you cannot hear or be heard
 
-1. Make sure you launched the **Fracturepoint pack profile**, rather than an unmodded or temporary test profile. Joining through normal Java Minecraft does not install voice mods by itself.
-2. Open **V → Settings**. Select the microphone and output device you actually use, check the microphone test, and check the voice volume and talk mode. A local microphone test checks your input; it does not by itself prove another player can hear you.
+1. Make sure you launched the **Fracturepoint pack profile**. Joining through normal Java Minecraft does not install voice mods by itself.
+2. Open **V → Settings**. Select the microphone and output device you actually use, check the microphone test, and check the voice volume and talk mode. A local microphone test checks your input. It does not by itself prove another player can hear you.
 3. Check that voice is not disabled, your microphone is not muted in voice-activation mode, and both players are close enough. In push-to-talk mode, hold your assigned key.
 4. If you see **Voice chat not connected** or a disconnected-plug icon, disconnect from Minecraft and join again. After a pack update, fully close and relaunch this profile first. Do not reinstall everything as your first step.
-5. If the disconnected state remains, ask in Discord for help. Mention the launcher/profile you used, the exact message and whether the microphone test works. A network, VPN or firewall can block voice even while Minecraft itself connects; voice uses UDP 24454. Do not disable your firewall as a general fix.
+5. If the disconnected state remains, ask in Discord for help. Mention the launcher/profile you used, the exact message and whether the microphone test works. A network, VPN or firewall can block voice even while Minecraft itself connects. Voice uses UDP 24454. Do not disable your firewall as a general fix.
 
 Each player chooses their own microphone and talk mode once. The pack does not turn on an always-open microphone or bypass operating-system permissions. See [Simple Voice Chat's setup guide](https://dev.modrepo.de/minecraft/voicechat/wiki/client_setup) and [troubleshooting guide](https://dev.modrepo.de/minecraft/voicechat/wiki/troubleshooting).
 
 ## Alternative download
 
-If you prefer the smaller initial download, the [lightweight starter pack](https://github.com/dolphindadskies/fracturepoint-server/raw/refs/heads/main/downloads/Fracturepoint-starter-26.2-1.0.1.mrpack) installs AutoModpack first. Join, accept **Download modpack**, close and relaunch when prompted, then join again and press **V** for your first voice setup. Import only one pack per profile.
+If the main site is unreachable, GitHub also hosts the [earlier full fallback pack](https://github.com/dolphindadskies/fracturepoint-server/raw/refs/heads/main/downloads/Fracturepoint-full-fallback-26.2-1.0.1.mrpack) and [lightweight AutoModpack starter](https://github.com/dolphindadskies/fracturepoint-server/raw/refs/heads/main/downloads/Fracturepoint-starter-26.2-1.0.1.mrpack). These are older builds. Expect a managed update and possible restart. Import only one pack per profile. See [checksums for these GitHub files](SHA256SUMS.txt).
 
 ## Your saved server entry
 
-Both imported packs include **Fracturepoint SMP** with its address and icon. Pack updates do not replace favorites in other profiles. Normal Direct Connect cannot add a favorite automatically; use **Add Server** if you need to add the address manually.
+The current pack includes the Fracturepoint SMP entry. On a vanilla profile, use **Add Server** to save it.
 
 ## What's included
 
-AutoModpack 4.0.7, Simple Voice Chat 2.6.22, Fabric API 0.160.0, Sodium 0.9.2 and Lithium 0.25.3 for Minecraft 26.2. The optional managed pack enables automatic updates; the voice mod enables in-game proximity voice.
-
-Both packs include only the server's **public certificate fingerprint**, not passwords or private keys. Downloads use official publisher hosting. There are no admin tools, cheats, personal maps, shaders or personal audio-device settings in these packs. See `SHA256SUMS.txt` in this folder for artifact checksums.
+The current managed pack includes AutoModpack, Simple Voice Chat, Fabric API, Sodium, Lithium and [Bobby](https://modrinth.com/mod/bobby). The server also offers the Fracturepoint menu. Each player chooses their own audio devices.
 
 ## Cannon videos and build resources
 
@@ -61,8 +68,6 @@ See the [pearl launcher and orbital cannon guide](../guides/CANNONS.md) for crea
 ## Credits
 
 - [AutoModpack](https://modrinth.com/mod/automodpack) by Skidam and contributors.
-- [Simple Voice Chat](https://modrinth.com/mod/simple-voice-chat) by Max Henkel and contributors; [modpack permission](https://dev.modrepo.de/minecraft/voicechat/faq).
+- [Simple Voice Chat](https://modrinth.com/mod/simple-voice-chat) by Max Henkel and contributors. [Modpack permission](https://dev.modrepo.de/minecraft/voicechat/faq).
 - [Fabric API](https://modrinth.com/mod/fabric-api) by FabricMC.
 - [Sodium](https://modrinth.com/mod/sodium) and [Lithium](https://modrinth.com/mod/lithium) by CaffeineMC and contributors.
-
-
