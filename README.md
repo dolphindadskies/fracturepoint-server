@@ -26,6 +26,12 @@ Fracturepoint opened November 8, 2026. There are no scheduled wipes, land claims
 
 Use `/guide` for help, `/duping` for current event status and `/discord` for the community. You can also open **Pause → Server Links**.
 
+## Looking for a public server like Unstable SMP?
+
+If Wemmbu’s videos made you want to try an ender pearl launcher or build a coordinate-targeted orbital strike cannon, you can do both here. Fracturepoint is an independent Java survival server. The redstone builds take supplies, preparation and a safe place to test. The shared orbital cannon is closed to public operation.
+
+[Why Fracturepoint was built](https://fracturepoint.duckdns.org/#story) · [Things to do with friends](https://fracturepoint.duckdns.org/things-to-do) · [How the cannons work](https://fracturepoint.duckdns.org/cannons)
+
 ## Optional proximity voice
 
 See [voice setup and troubleshooting](downloads/README.md) for the Windows installer and the Prism or Modrinth pack. Use `/starter` for setup help in game. Once you’ve launched the Fracturepoint profile, press **V** to choose your microphone and output device.
