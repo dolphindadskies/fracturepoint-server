@@ -16,6 +16,8 @@ Build a route to the restored classic Far Lands, experiment with ender pearl lau
 
 There’s no whitelist or application. You can join directly from Minecraft even if your browser can’t open the website. Bedrock Edition isn’t supported.
 
+[First five minutes](guides/FIRST-NIGHT.md) · [Castle and railway photos](#inside-fracturepoint) · [Far Lands route calculator](https://fracturepoint.duckdns.org/far-lands#route)
+
 ## What to expect
 
 New players start at random in a 2,000 × 2,000 area. If you land among ruins, head for the nearest tree line and gather food. Get off the main trail before you hide your first supplies. To meet a friend, agree on a landmark in a whisper with `/msg PlayerName hello`.
@@ -44,6 +46,16 @@ The restored classic Far Lands begin around **12.55 million blocks** from the ce
 The launch barrel event runs through **December 31, 2026**, ending at **12:00 AM Pacific on January 1, 2027**. Check `/duping` before using the method. Other item duplication exploits are outside the event. TNT duplication for player-built mechanisms is allowed separately.
 
 [Join Discord](https://discord.gg/Wy9r5aJ4EH) for the event video and community guides.
+
+## Inside Fracturepoint
+
+The castle courtyard and Central Station are player builds away from spawn. The giant creeper marks the fireworks line, and the glow squid marks the ink line. These photos are from the server.
+
+[![Cherry trees and reflecting pools at the Fracturepoint castle](branding/world-tour/castle-court.webp)](https://fracturepoint.duckdns.org/#gallery)
+
+| Central Station at sunrise | The railway at night |
+| --- | --- |
+| ![The creeper above Central Station at sunrise](branding/world-tour/rail-sunrise.webp) | ![The totem, giant slime and glow squid over the station at night](branding/world-tour/rail-yard.webp) |
 
 ## Find Fracturepoint on Minecraft server lists
 
