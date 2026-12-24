@@ -2,21 +2,21 @@
 
 <img src="branding/fsmp-mossy-stone-icon.png" alt="Fracturepoint SMP mossy stone FSMP icon" width="100" height="100">
 
-**Server address** `fracturepoint.duckdns.org` · **Java Edition 26.2** · **Public** · **Hard survival**
+**Server address** `play.fracturepointsmp.com` · **Java Edition 26.2** · **Public** · **Hard survival**
 
 Build a route to the restored classic Far Lands, experiment with ender pearl launchers and orbital TNT cannons, or hide a base where nobody has thought to look. Fracturepoint is a permanent survival world where players can fight, raid and destroy builds.
 
-[Copy the server address and see the world](https://fracturepoint.duckdns.org/) · [Cannon designs](guides/CANNONS.md) · [Rules](SERVER-RULES.md) · [Discord](https://discord.gg/Wy9r5aJ4EH)
+[Copy the server address and see the world](https://fracturepointsmp.com/) · [Cannon designs](guides/CANNONS.md) · [Rules](SERVER-RULES.md) · [Discord](https://discord.gg/Wy9r5aJ4EH)
 
 ## Join with vanilla Minecraft
 
 1. Launch **Minecraft Java Edition 26.2**. You can join without installing any mods.
-2. Open **Multiplayer → Add Server** and enter `fracturepoint.duckdns.org`.
+2. Open **Multiplayer → Add Server** and enter `play.fracturepointsmp.com`.
 3. Choose **Done → Join Server**. Accept the server artwork when prompted.
 
 There’s no whitelist or application. You can join directly from Minecraft even if your browser can’t open the website. Bedrock Edition isn’t supported.
 
-[First five minutes](guides/FIRST-NIGHT.md) · [Castle and railway photos](#inside-fracturepoint) · [Far Lands route calculator](https://fracturepoint.duckdns.org/far-lands#route)
+[First five minutes](guides/FIRST-NIGHT.md) · [Castle and railway photos](#inside-fracturepoint) · [Far Lands route calculator](https://fracturepointsmp.com/far-lands#route)
 
 ## What to expect
 
@@ -30,7 +30,7 @@ Use `/guide` for help, `/duping` for current event status and `/discord` for the
 
 If Wemmbu’s videos made you want to try an ender pearl launcher or build a coordinate-targeted orbital strike cannon, you can do both here. Fracturepoint is an independent Java survival server. The redstone builds take supplies, preparation and a safe place to test. The shared orbital cannon is closed to public operation.
 
-[Why Fracturepoint was built](https://fracturepoint.duckdns.org/#story) · [Things to do with friends](https://fracturepoint.duckdns.org/things-to-do) · [How the cannons work](https://fracturepoint.duckdns.org/cannons)
+[Why Fracturepoint was built](https://fracturepointsmp.com/#story) · [Things to do with friends](https://fracturepointsmp.com/things-to-do) · [How the cannons work](https://fracturepointsmp.com/cannons)
 
 ## Optional proximity voice
 
@@ -45,7 +45,7 @@ The restored classic Far Lands begin around **12.55 million blocks** from the ce
 - **Pearl cannons** launch an ender pearl for long-distance travel. Range depends on the build and the launch.
 - **Orbital strike cannons** fire TNT at coordinates programmed in advance. A fishing rod can trigger release. Players can build their own machines. The shared orbital installation is closed to public operation.
 
-[Compare the two machines](https://fracturepoint.duckdns.org/cannons) or [open the original videos, schematics and launch notes](guides/CANNONS.md). Fracturepoint is independent of Unstable SMP and its creators.
+[Compare the two machines](https://fracturepointsmp.com/cannons) or [open the original videos, schematics and launch notes](guides/CANNONS.md). Fracturepoint is independent of Unstable SMP and its creators.
 
 ## Launch duping
 
@@ -55,7 +55,7 @@ The launch barrel event runs through **December 31, 2026**, ending at **12:00 AM
 
 ## Inside Fracturepoint
 
-**Join on Java 26.2** · `fracturepoint.duckdns.org` · [Optional starter pack and voice setup](downloads/README.md)
+**Join on Java 26.2** · `play.fracturepointsmp.com` · [Optional starter pack and voice setup](downloads/README.md)
 
 ![Fracturepoint SMP promotional artwork with a campfire and the Far Lands](branding/world-tour/fracturepoint.webp)
 
@@ -65,7 +65,7 @@ The launch barrel event runs through **December 31, 2026**, ending at **12:00 AM
 
 The castle courtyard and Central Station are player builds away from spawn. The giant creeper marks the fireworks line, and the glow squid marks the ink line. These photos are from the server.
 
-[![Cherry trees and reflecting pools at the Fracturepoint castle](branding/world-tour/castle-court.webp)](https://fracturepoint.duckdns.org/#gallery)
+[![Cherry trees and reflecting pools at the Fracturepoint castle](branding/world-tour/castle-court.webp)](https://fracturepointsmp.com/#gallery)
 
 ![Gold trim and glass arches inside the Fracturepoint castle](branding/world-tour/gallery.webp)
 

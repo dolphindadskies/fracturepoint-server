@@ -1,6 +1,6 @@
 # Your first five minutes on Fracturepoint SMP
 
-**Minecraft Java 26.2** · `fracturepoint.duckdns.org` · [How to join](../README.md) · [Survival rules](../SERVER-RULES.md)
+**Minecraft Java 26.2** · `play.fracturepointsmp.com` · [How to join](../README.md) · [Survival rules](../SERVER-RULES.md)
 
 ## If you're hungry or getting chased
 
@@ -22,7 +22,7 @@ For help, type `/guide`. Use `/msg PlayerName hello` to plan a meeting privately
 
 Start with a short route you can retrace. The restored cliffs are roughly 12.55 million blocks out on either X or Z. A straight Nether route from the center works out to roughly 1.57 million blocks. At 50,000 Nether blocks per trip, that’s about 32 legs before detours. Check both sides of your first portal and keep a way to relight it. Hide coordinates in screenshots.
 
-[Plan a route](https://fracturepoint.duckdns.org/far-lands#route) · [Pearl launchers and orbital cannons](CANNONS.md) · [Voice setup](../downloads/README.md)
+[Plan a route](https://fracturepointsmp.com/far-lands#route) · [Pearl launchers and orbital cannons](CANNONS.md) · [Voice setup](../downloads/README.md)
 
 ![Inside the glass gallery at the castle on Fracturepoint SMP](../branding/world-tour/gallery.webp)
 

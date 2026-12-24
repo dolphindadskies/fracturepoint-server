@@ -1,6 +1,6 @@
 # Cannon guide — pearl launcher and orbital cannon
 
-**Fracturepoint SMP** · Minecraft Java 26.2 · `fracturepoint.duckdns.org` · [Join the server](../README.md) · [See the world](https://fracturepoint.duckdns.org/)
+**Fracturepoint SMP** · Minecraft Java 26.2 · `play.fracturepointsmp.com` · [Join the server](../README.md) · [See the world](https://fracturepointsmp.com/)
 
 Which machine are you looking for?
 
@@ -40,7 +40,7 @@ The physical design is **cubicmetre's Orbital Strike Cannon**, built on Fracture
 - [Get the original schematics](https://www.mediafire.com/folder/p9dugihg28wnr/Orbital_Strike_Cannon_6.0).
 - [Use the orbital fire-control calculator](https://osc-fire-control.cubicmetre.net/).
 
-The links cover the original machine and its programmed targets. For a shorter overview, [compare pearl travel and orbital targeting](https://fracturepoint.duckdns.org/cannons).
+The links cover the original machine and its programmed targets. For a shorter overview, [compare pearl travel and orbital targeting](https://fracturepointsmp.com/cannons).
 
 ### Why does Wemmbu's version look different?
 

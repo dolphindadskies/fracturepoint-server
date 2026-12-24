@@ -1,6 +1,6 @@
 # Fracturepoint SMP server rules
 
-**Minecraft Java 26.2** · `fracturepoint.duckdns.org` · [How to join](README.md) · [Server homepage](https://fracturepoint.duckdns.org/)
+**Minecraft Java 26.2** · `play.fracturepointsmp.com` · [How to join](README.md) · [Server homepage](https://fracturepointsmp.com/)
 
 ## What survives here?
 

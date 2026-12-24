@@ -1,11 +1,11 @@
 # Join Fracturepoint SMP
 
-**Minecraft Java Edition 26.2** · `fracturepoint.duckdns.org` · [World and first night](https://fracturepoint.duckdns.org/#first-night) · [Server rules](../SERVER-RULES.md)
+**Minecraft Java Edition 26.2** · `play.fracturepointsmp.com` · [World and first night](https://fracturepointsmp.com/#first-night) · [Server rules](../SERVER-RULES.md)
 
 ## Join with vanilla Minecraft
 
 1. Open **Java Edition 26.2 → Multiplayer → Add Server**.
-2. Enter `fracturepoint.duckdns.org`. Choose **Done → Join Server**.
+2. Enter `play.fracturepointsmp.com`. Choose **Done → Join Server**.
 3. Accept the server artwork if prompted. Type `/guide` for help.
 
 You can play without installing any mods. If the website won’t open, join from Minecraft with the address above. The remaining steps are optional.
@@ -16,14 +16,14 @@ Already hearing other players? Keep your current profile.
 
 ### Windows with the official Minecraft Launcher
 
-1. Quit Minecraft and its launcher. Open the [Fracturepoint player pack page](https://fracturepoint.duckdns.org/join?manual=1) and choose **Download for Windows**.
+1. Quit Minecraft and its launcher. Open the [Fracturepoint player pack page](https://fracturepointsmp.com/join?manual=1) and choose **Download for Windows**.
 2. Open **Fracturepoint Setup**. It’s an unsigned community installer, so Windows may show a publisher warning. Only proceed if you trust the file. Setup needs no password. Use the official launcher for sign-in.
 3. Keep the launcher in front while setup tries to start the game. If Play stays on screen, choose **Java Edition → Installations → Fracturepoint SMP → Play**. Use the saved **Fracturepoint SMP** entry in Multiplayer if the game doesn’t join automatically.
 4. Press **V** in the game. Select your microphone and headphones. Choose a push-to-talk key or voice activation, then try the microphone test.
 
 ### Prism Launcher or Modrinth on Windows, macOS or Linux
 
-1. [Download the Java 26.2 player pack](https://fracturepoint.duckdns.org/Fracturepoint-26.2-1.2.1.mrpack) and import it into [Prism Launcher](https://prismlauncher.org/download/) or the [Modrinth App](https://modrinth.com/app).
+1. [Download the Java 26.2 player pack](https://fracturepointsmp.com/Fracturepoint-26.2-1.2.1.mrpack) and import it into [Prism Launcher](https://prismlauncher.org/download/) or the [Modrinth App](https://modrinth.com/app).
 2. Launch the imported profile and open **Multiplayer → Fracturepoint SMP → Join**. Allow the managed update if prompted. If Minecraft asks for a restart, close it and launch that same profile again.
 3. Press **V** to select your microphone, headphones and talk mode.
 
