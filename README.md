@@ -2,7 +2,7 @@
 
 <img src="branding/fsmp-mossy-stone-icon.png" alt="Fracturepoint SMP mossy stone FSMP icon" width="100" height="100">
 
-**Server address** `play.fracturepointsmp.com` · **Java Edition 26.2** · **Public** · **Hard survival**
+**Server address** `play.fracturepointsmp.com` · **Java Edition 1.20–26.2** (26.2 recommended) · **Public** · **Hard survival**
 
 Build a route to the restored classic Far Lands, experiment with ender pearl launchers and orbital TNT cannons, or hide a base where nobody has thought to look. Fracturepoint is a permanent survival world where players can fight, raid and destroy builds.
 
@@ -76,6 +76,20 @@ The castle courtyard and Central Station are player builds away from spawn. The 
 | Central Station at sunrise | The railway at night |
 | --- | --- |
 | ![The creeper above Central Station at sunrise](branding/world-tour/rail-sunrise.webp) | ![The totem, giant slime and glow squid over the station at night](branding/world-tour/rail-yard.webp) |
+
+### After dark at Fracturepoint
+
+Look up on East Avenue and you’ll see a bee the size of a building. Down in Nightwell, a row of bubbles gives away what’s under those copper trapdoors.
+
+| The west terrace | Under the chandelier |
+| --- | --- |
+| [![Cherry trees below the clock tower](https://fracturepointsmp.com/cherry-ramparts-sm.webp)](https://fracturepointsmp.com/cherry-ramparts.webp) | [![Inside the castle gallery](https://fracturepointsmp.com/chandelier-hall-sm.webp)](https://fracturepointsmp.com/chandelier-hall.webp) |
+| **Nightwell’s pearl stasis hall** | **The chambers up close** |
+| [![The gold ring above the pearl stasis hall](https://fracturepointsmp.com/nightwell-sm.webp)](https://fracturepointsmp.com/nightwell.webp) | [![Bubble columns under copper trapdoors](https://fracturepointsmp.com/stasis-bubbles-sm.webp)](https://fracturepointsmp.com/stasis-bubbles.webp) |
+| **The sky railway** | **East Avenue** |
+| [![Two powered rails inside the glass sky railway](https://fracturepointsmp.com/twin-rails-sm.webp)](https://fracturepointsmp.com/twin-rails.webp) | [![A giant bee above the lamps on East Avenue](https://fracturepointsmp.com/bee-avenue-sm.webp)](https://fracturepointsmp.com/bee-avenue.webp) |
+
+[Open the full gallery and copy the server address](https://fracturepointsmp.com/?via=github#gallery)
 
 ### Barrel dupe guide
 
