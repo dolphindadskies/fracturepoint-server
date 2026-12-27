@@ -6,7 +6,7 @@
 
 Build a route to the restored classic Far Lands, experiment with ender pearl launchers and orbital TNT cannons, or hide a base where nobody has thought to look. Fracturepoint is a permanent survival world where players can fight, raid and destroy builds.
 
-[Copy the server address and see the world](https://fracturepointsmp.com/) · [Cannon designs](guides/CANNONS.md) · [Rules](SERVER-RULES.md) · [Discord](https://discord.gg/Wy9r5aJ4EH)
+[Copy the server address and see the world](https://fracturepointsmp.com/?via=github) · [Cannon designs](guides/CANNONS.md) · [Rules](SERVER-RULES.md) · [Discord](https://discord.gg/Wy9r5aJ4EH)
 
 ## Join with vanilla Minecraft
 
@@ -40,9 +40,9 @@ See [voice setup and troubleshooting](downloads/README.md) for the Windows insta
 
 The restored classic Far Lands begin around **12.55 million blocks** from the center. Players build their own Nether routes, highways and launchers. A route that gets your crew home can also lead rivals straight to your base.
 
-[![The forest at the first Far Lands cliffs on Fracturepoint](https://fracturepointsmp.com/frontier-01-sm.webp)](https://fracturepointsmp.com/far-lands#beyond)
+[![The forest at the first Far Lands cliffs on Fracturepoint](https://fracturepointsmp.com/frontier-01-sm.webp)](https://fracturepointsmp.com/far-lands?via=github#beyond)
 
-[**Past the Far Lands · 13 in-game screenshots**](https://fracturepointsmp.com/far-lands#beyond) — What happens if you keep going past the first wall? Open the journal to follow the trip one stop at a time. We used a separate Java 26.2 world with the server’s seed and terrain generator so nobody’s base or travel route appears in the photos.
+[**Past the Far Lands · 13 in-game screenshots**](https://fracturepointsmp.com/far-lands?via=github#beyond) — What happens if you keep going past the first wall? Open the journal to follow the trip one stop at a time. We used a separate Java 26.2 world with the server’s seed and terrain generator so nobody’s base or travel route appears in the photos.
 
 ## Cannons and long-distance travel
 
