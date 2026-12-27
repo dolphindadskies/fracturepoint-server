@@ -40,6 +40,10 @@ See [voice setup and troubleshooting](downloads/README.md) for the Windows insta
 
 The restored classic Far Lands begin around **12.55 million blocks** from the center. Players build their own Nether routes, highways and launchers. A route that gets your crew home can also lead rivals straight to your base.
 
+[![The forest at the first Far Lands cliffs on Fracturepoint](https://fracturepointsmp.com/frontier-01-sm.webp)](https://fracturepointsmp.com/far-lands#beyond)
+
+[**Past the Far Lands · 13 in-game screenshots**](https://fracturepointsmp.com/far-lands#beyond) — What happens if you keep going past the first wall? Open the journal to follow the trip one stop at a time. We used a separate Java 26.2 world with the server’s seed and terrain generator so nobody’s base or travel route appears in the photos.
+
 ## Cannons and long-distance travel
 
 - **Pearl cannons** launch an ender pearl for long-distance travel. Range depends on the build and the launch.
