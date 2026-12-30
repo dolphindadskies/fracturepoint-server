@@ -2,6 +2,10 @@
 
 **Minecraft Java 26.2** · `play.fracturepointsmp.com` · [How to join](../README.md) · [Survival rules](../SERVER-RULES.md)
 
+## Check for a starter kit
+
+Starting with the December 30, 2026 restart, type `/duping` to check the event. During dupe events everyone can use `/starterkit` as often as they like. Keep one slot free, then place the black shulker box to unpack Protection I diamond gear, 10 Ender Chests and barrel supplies. [See everything in the kit](https://fracturepointsmp.com/#starterkit).
+
 ## If you're hungry or getting chased
 
 **Get cover first.** Put solid blocks between you and a skeleton or creeper. Dig sideways into a bank and close the opening if you need a moment. Walk when the road is clear so you have enough hunger to sprint when you need it. Starvation can kill on Hard.
