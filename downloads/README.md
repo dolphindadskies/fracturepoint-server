@@ -10,6 +10,8 @@
 
 You can play without installing any mods. If the website won’t open, join from Minecraft with the address above. The remaining steps are optional.
 
+**In-game starter kit** · From the December 30, 2026 restart, everyone can use [`/starterkit`](https://fracturepointsmp.com/#starterkit) as often as they like during dupe events. Type `/duping` to check. No client download is needed for this command.
+
 ## Add proximity voice
 
 Already hearing other players? Keep your current profile.
