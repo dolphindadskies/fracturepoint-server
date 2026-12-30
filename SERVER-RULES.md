@@ -10,6 +10,7 @@ This is a permanent survival anarchy world. PvP, raiding, theft and griefing are
 
 - Vanilla Java and modified clients can join. The [player pack](downloads/README.md) is optional. Some movement and combat actions are restricted by server checks.
 - The launch barrel event runs through December 31, 2026, Pacific time. Type `/duping` for the current status and method. Other item duplication exploits are outside the event.
+- From the December 30, 2026 restart, everyone can claim [`/starterkit`](https://fracturepointsmp.com/#starterkit) without a limit while a dupe event is active. Check `/duping` in game.
 - TNT duplication is allowed for player-built mechanisms. See the [cannon guide](guides/CANNONS.md) for what the two launchers do.
 - Don’t run lag machines, deliberately overload terrain generation or use exploits to disrupt the server.
 
