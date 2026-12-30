@@ -18,6 +18,12 @@ There’s no whitelist or application. You can join directly from Minecraft even
 
 [First five minutes](guides/FIRST-NIGHT.md) · [Castle and railway photos](#inside-fracturepoint) · [Far Lands route calculator](https://fracturepointsmp.com/far-lands#route)
 
+### Starter kits during dupe events
+
+The starter kit update is scheduled for the December 30, 2026 restart. Type `/duping` to check the event. While it's open, everyone can use **`/starterkit`** as often as they like. Keep one slot free, then place the black shulker box to unpack it.
+
+Each kit includes Protection I diamond armor, weapons, a crest shield, tools, food, 10 Ender Chests, 3 barrels and 3 redstone blocks. Elytra and fireworks are excluded. [Full contents](https://fracturepointsmp.com/#starterkit) · [How to use the barrels](#barrel-dupe-guide)
+
 ## What to expect
 
 New players start at random in a 2,000 × 2,000 area. If you land among ruins, head for the nearest tree line and gather food. Get off the main trail before you hide your first supplies. To meet a friend, agree on a landmark in a whisper with `/msg PlayerName hello`.
