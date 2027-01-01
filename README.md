@@ -20,7 +20,7 @@ There’s no whitelist or application. You can join directly from Minecraft even
 
 ### Starter kits during dupe events
 
-The starter kit update is scheduled for the December 30, 2026 restart. Type `/duping` to check the event. While it's open, everyone can use **`/starterkit`** as often as they like. Keep one slot free, then place the black shulker box to unpack it.
+Type `/duping` to check the event. While it's open, everyone can use **`/starterkit`** as often as they like. Keep one slot free, then place the black shulker box to unpack it.
 
 Each kit includes Protection I diamond armor, weapons, a crest shield, tools, food, 10 Ender Chests, 3 barrels and 3 redstone blocks. Elytra and fireworks are excluded. [Full contents](https://fracturepointsmp.com/#starterkit) · [How to use the barrels](#barrel-dupe-guide)
 
@@ -59,7 +59,7 @@ The restored classic Far Lands begin around **12.55 million blocks** from the ce
 
 ## Launch duping
 
-The launch barrel event runs through **December 31, 2026**, ending at **12:00 AM Pacific on January 1, 2027**. Check `/duping` before using the method. Other item duplication exploits are outside the event. TNT duplication for player-built mechanisms is allowed separately.
+The barrel dupe event runs through **January 15, 2027 (Pacific time)**. Check `/duping` before using the method. Other item duplication exploits are outside the event. TNT duplication for player-built mechanisms is allowed separately.
 
 [See the barrel steps with pictures](#barrel-dupe-guide) or [join Discord](https://discord.gg/Wy9r5aJ4EH) for the event video and community guides.
 
@@ -101,7 +101,7 @@ Look up on East Avenue and you’ll see a bee the size of a building. Down in Ni
 
 ![A player puts a diamond in a barrel on a redstone block. The four steps are below.](branding/world-tour/barrel-guide.webp)
 
-In **Survival**, check `/duping` first. This launch event runs through **December 31, 2026 (Pacific)**.
+In **Survival**, check `/duping` first. The event runs through **January 15, 2027 (Pacific time)**.
 
 1. Place a **redstone block**. Put a **barrel** directly on top.
 2. Open the barrel. Put the item you want to copy in the **top-left slot**. Close the barrel.
