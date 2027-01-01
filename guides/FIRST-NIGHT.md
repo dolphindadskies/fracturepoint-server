@@ -4,7 +4,7 @@
 
 ## Check for a starter kit
 
-Starting with the December 30, 2026 restart, type `/duping` to check the event. During dupe events everyone can use `/starterkit` as often as they like. Keep one slot free, then place the black shulker box to unpack Protection I diamond gear, 10 Ender Chests and barrel supplies. [See everything in the kit](https://fracturepointsmp.com/#starterkit).
+The barrel dupe event runs through January 15, 2027 (Pacific time). Type `/duping` to check the event. During dupe events everyone can use `/starterkit` as often as they like. Keep one slot free, then place the black shulker box to unpack Protection I diamond gear, 10 Ender Chests and barrel supplies. [See everything in the kit](https://fracturepointsmp.com/#starterkit).
 
 ## If you're hungry or getting chased
 
